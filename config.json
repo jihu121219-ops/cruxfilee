@@ -1,0 +1,5 @@
+{
+  "clientId": "1577349981172531311",
+  "clientSecret": "-6daD9mOtJOtdbQinyyQOIxG_F9bE2jS",
+  "redirectUri": "https://cruxfileshare.vercel.app/api/auth/callback/discord"
+}

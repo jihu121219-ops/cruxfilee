@@ -1,0 +1,12 @@
+[CRUX Discord 로그인 설정]
+1. config.json에 clientId, clientSecret 입력
+2. config.json의 redirectUri를 현재 주소로 설정
+3. Discord Developer Portal > OAuth2 > Redirects에 동일한 redirectUri 등록 후 저장
+4. 로컬: .env.local에 AUTH_SECRET 및 BLOB_READ_WRITE_TOKEN 설정
+5. Vercel: AUTH_SECRET, BLOB_READ_WRITE_TOKEN, AUTH_DISCORD_ID, AUTH_DISCORD_SECRET 환경변수 등록
+6. Vercel OAuth Redirects 예시:
+   https://내-프로젝트.vercel.app/api/auth/callback/discord
+7. Redeploy 후 로그인/업로드/다운로드 테스트
+
+참고: redirectUri는 콜백 주소를 기록하는 설정입니다. Auth.js가 실제 OAuth 콜백 URL을 구성하므로
+config.json의 값만 변경해도 Discord Developer Portal 등록이나 Vercel 환경 설정이 자동 변경되지는 않습니다.
